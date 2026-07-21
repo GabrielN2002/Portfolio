@@ -69,7 +69,7 @@ export default function Home() {
 				<div>
 					<h2 className="border-s border-emerald-500 ps-2">Tech Stack</h2>
 					<div className="m-2 space-x-2 space-y-2 ">
-						{["Next.JS", "React.JS", "TypeScript", "Tailwind", "Java", "Spring Boot"].map(
+						{["Next.js", "React.js", "TypeScript", "Tailwind", "Java", "Spring Boot"].map(
 							(tech, index) => (
 								<Badge
 									variant="outline"

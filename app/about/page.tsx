@@ -3,17 +3,14 @@ export default function About() {
 		<div className="flex flex-col gap-5 w-full mx-auto max-w-7xl p-5">
 			<div className="">
 				<h2 className="border-s border-emerald-500 ps-2">About Me</h2>
-			</div>
-			<div className="flex flex-col gap-3">
-				<h2 className="border-s border-emerald-500 ps-2">What I Focus On</h2>
-				<div className="p-3 rounded-xl">
+				<div className="p-3">
 					<p>
-						Most of my experience is in building web applications that are simple, practical, and
-						easy to use.
-					</p>
-					<p>
-						I also have experience with embedded programming using the ESP32 and the Arduino
-						framework.
+						I'm Gabriel Nieves, a Computer Science student from Puerto Rico focused on frontend web
+						development. Most of my experience comes from building web applications with React,
+						Next.js, TypeScript, and Tailwind CSS. I enjoy creating clean and practical user
+						interfaces that are easy to use and maintain. Through each project, I focus on improving
+						my development skills, writing organized code, and building applications that solve real
+						problems.
 					</p>
 				</div>
 			</div>
@@ -23,8 +20,8 @@ export default function About() {
 					<div>
 						<p className="font-bold">Frontend:</p>
 						<ul className="list-inside list-disc">
-							<li>React.JS</li>
-							<li>Next.JS</li>
+							<li>React.js</li>
+							<li>Next.js</li>
 							<li>TypeScript</li>
 							<li>HTML</li>
 							<li>CSS</li>
@@ -45,6 +42,7 @@ export default function About() {
 							<li>APIs</li>
 							<li>Databases</li>
 							<li>Backend Development</li>
+							<li>Arduino</li>
 						</ul>
 					</div>
 				</div>
@@ -52,7 +50,7 @@ export default function About() {
 			<div className="flex flex-col gap-3">
 				<h2 className="border-s border-emerald-500 ps-2">Education</h2>
 
-				<div className="ps-3">
+				<div className="p-3">
 					<p className="font-bold">Inter American University of Puerto Rico, Aguadilla, PR</p>
 					<div className="flex justify-between ps-3">
 						<span>Bachelor of Science in Computer Science</span>
@@ -60,7 +58,7 @@ export default function About() {
 					</div>
 				</div>
 
-				<div className="ps-3">
+				<div className="p-3">
 					<p className="font-bold">Inter American University of Puerto Rico, Bayamón, PR</p>
 					<div className="flex justify-between ps-3">
 						<span>
@@ -70,7 +68,7 @@ export default function About() {
 						<span>2021-2024 (Transferred)</span>
 					</div>
 				</div>
-				<div className="ps-3">
+				<div className="p-3">
 					<p className="font-bold">US Army Aviation Logistics School, Ft Eustis, VA </p>
 					<div className="flex justify-between ps-3">
 						<span>UH-60 A/L-M Helicopter Repairer</span>
@@ -84,7 +82,7 @@ export default function About() {
 					<p>
 						Outside of programming, I enjoy a good view. Whether I'm hiking or flying as a
 						helicopter crew chief with the Army National Guard, I like seeing Puerto Rico from a
-						different perspective, especially from 500 feet or higher.
+						different perspective.
 					</p>
 				</div>
 			</div>

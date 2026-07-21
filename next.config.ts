@@ -4,7 +4,7 @@ const isDev = process.env.NODE_ENV === "development";
 
 const nextConfig: NextConfig = {
 	/* config options here */
-	allowedDevOrigins: ["192.168.*.*"],
+	allowedDevOrigins: ["*.*.*.*"],
 	images: {
 		unoptimized: isDev,
 		remotePatterns: [
