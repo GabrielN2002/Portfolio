@@ -37,12 +37,14 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 					variant="secondary"
 					asChild
 				>
-					<Link
-						target="_blank"
-						href={project.link}
-					>
-						Demo <ExternalLink />
-					</Link>
+					{project.link && (
+						<Link
+							target="_blank"
+							href={project.link}
+						>
+							Demo <ExternalLink />
+						</Link>
+					)}
 				</Button>
 
 				<div className="absolute bottom-3 left-3">
@@ -86,24 +88,28 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 			</div>
 
 			<div className="flex flex-row gap-3 justify-end">
-				<Button
-					variant="secondary"
-					asChild
-				>
-					<Link href={project.detailsLink}>View Details</Link>
-				</Button>
-
-				<Button
-					variant="secondary"
-					asChild
-				>
-					<Link
-						target="_blank"
-						href={project.githubLink}
+				{project.detailsLink && (
+					<Button
+						variant="secondary"
+						asChild
 					>
-						<SiGithub />
-					</Link>
-				</Button>
+						<Link href={project.detailsLink}>View Details</Link>
+					</Button>
+				)}
+
+				{project.githubLink && (
+					<Button
+						variant="secondary"
+						asChild
+					>
+						<Link
+							target="_blank"
+							href={project.githubLink}
+						>
+							<SiGithub />
+						</Link>
+					</Button>
+				)}
 			</div>
 		</div>
 	);

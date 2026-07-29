@@ -11,7 +11,7 @@ export const contentType = "image/png";
 export default function Icon() {
 	return new ImageResponse(
 		// ImageResponse JSX element
-		<div tw="flex justify-center items-center rounded-lg h-full w-full ">
+		<div tw="flex justify-center items-center rounded-lg h-full w-full bg-neutral-900">
 			<div tw="flex">
 				<svg
 					width="23.3"
