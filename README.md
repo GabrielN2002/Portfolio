@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Gabriel Nieves — Portfolio
+
+A personal portfolio website for Gabriel Nieves, a Computer Science student and web developer from Puerto Rico. The site introduces Gabriel, highlights his skills and education, showcases selected software and embedded-systems projects, and provides links to his résumé, GitHub profile, and contact information.
+
+## Features
+
+- Responsive home, about, projects, and contact pages
+- Featured project cards with technology tags and GitHub links
+- Dynamically generated project preview images
+- Light and dark themes based on the visitor's system preference
+- Downloadable résumé and direct contact links
+- Reusable UI components built with Radix UI and shadcn
+
+## Tech Stack
+
+- [Next.js 16](https://nextjs.org/) with the App Router
+- [React 19](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS 4](https://tailwindcss.com/)
+- [Motion](https://motion.dev/) for interface animations
+- [Radix UI](https://www.radix-ui.com/) and [shadcn](https://ui.shadcn.com/) components
+- Puppeteer and Chromium for dynamic project images
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
 
 ```bash
+git clone https://github.com/GabrielN2002/Portfolio.git
+cd Portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev    # Start the development server
+npm run build  # Create a production build
+npm run start  # Run the production build
+npm run lint   # Check the code with ESLint
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+app/                  Routes, page layouts, styling, and API endpoints
+components/           Shared site and UI components
+data/projects.ts      Portfolio project content
+data/imageGenerators/ Dynamic project preview image templates
+lib/                  Shared utilities
+public/               Static assets, including the résumé
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Updating Portfolio Content
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Edit `data/projects.ts` to add or update projects.
+- Edit the pages in `app/` to update biography, skills, education, or contact details.
+- Replace `public/resume.pdf` to publish a new résumé.
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The site is designed to be deployed on [Vercel](https://vercel.com/). Connect the repository to a Vercel project and deploy with the default Next.js settings.
