@@ -69,7 +69,7 @@ export default function Home() {
 				<div>
 					<h2 className="border-s border-emerald-500 ps-2">Tech Stack</h2>
 					<div className="m-2 space-x-2 space-y-2 ">
-						{["Next.js", "React","JavaScipt", "TypeScript", "Tailwind", "Java"].map(
+						{["Next.js", "React", "JavaScipt", "TypeScript", "Tailwind", "Java"].map(
 							(tech, index) => (
 								<Badge
 									variant="outline"
@@ -107,9 +107,9 @@ export default function Home() {
 								>
 									<Link
 										target="_blank"
-										href="mailto:nrgabriel2002@gmail.com"
+										href="mailto:gabrielnievesruiz@gmail.com"
 									>
-										<Mail /> <span>nrgabriel2002@gmail.com</span>
+										<Mail /> <span>gabrielnievesruiz@gmail.com</span>
 									</Link>
 								</Button>
 								<Button

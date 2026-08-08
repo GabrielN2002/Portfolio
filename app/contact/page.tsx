@@ -7,7 +7,6 @@ import { SiGithub } from "@icons-pack/react-simple-icons";
 import { Mail, MapPin } from "lucide-react";
 import Link from "next/link";
 
-
 export default function Contact() {
 	return (
 		<div className="flex flex-col gap-5 items-center w-full mx-auto max-w-7xl p-5">
@@ -22,9 +21,9 @@ export default function Contact() {
 					>
 						<Link
 							target="_blank"
-							href="mailto:nrgabriel2002@gmail.com"
+							href="mailto:gabrielnievesruiz@gmail.com"
 						>
-							<Mail /> <span>nrgabriel2002@gmail.com</span>
+							<Mail /> <span>gabrielnievesruiz@gmail.com</span>
 						</Link>
 					</Button>
 					<Button
