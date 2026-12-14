@@ -64,6 +64,16 @@ const projects: Project[] = [
 		githubLink: "https://github.com/GabrielN2002/ESP32-Based-RF-Transmitter",
 		techStack: ["Arduino"],
 	},
+	{
+		title: "Fuel Check",
+		description:
+			"A Progressive Web App (PWA) designed for aviation crews to calculate fuel consumption rates, remaining flight endurance, and projected fuel exhaustion times. Features a built-in timer, VFR and IFR reserve calculations, persistent local storage, and full offline functionality.",
+		link: "https://fuel-check.gabrielnieves.dev",
+		image: { path: "/api/og/fuelCheck", alt: "Project Image", width: 600, height: 400 },
+		detailsLink: "",
+		githubLink: "https://github.com/GabrielN2002/fuel-check",
+		techStack: ["React", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "PWA"],
+	},
 ];
 
 export default function getProjects() {
